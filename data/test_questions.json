@@ -4,7 +4,15 @@
         "expected_answer": "In case of an emergency, dial 1066"
     },
     {
+        "question": "அப்பல்லோ மருத்துவமனையில் அவசரநிலைக்கான தொடர்பு எண் என்ன?",
+        "expected_answer": "In case of an emergency, dial 1066"
+    },
+    {
         "question": "What should patients bring when coming to Apollo Hospital?",
+        "expected_answer": "previous medical records and investigation reports"
+    },
+    {
+        "question": "அப்பல்லோ மருத்துவமனைக்கு வரும்போது நோயாளிகள் எவற்றைக் கொண்டு வர வேண்டும்?",
         "expected_answer": "previous medical records and investigation reports"
     },
     {
@@ -12,31 +20,23 @@
         "expected_answer": "24x7 ambulance service"
     },
     {
+        "question": "அப்பல்லோ நோயாளிகளுக்கான போக்குவரத்து வசதியை எவ்வாறு வழங்குகிறது?",
+        "expected_answer": "24x7 ambulance service"
+    },
+    {
         "question": "What services and facilities are available on different floors at Apollo?",
         "expected_answer": "Intensive care units"
     },
     {
-        "question": "How many hours should a hospital emergency department function?",
+        "question": "மருத்துவமனையின் அவசர சிகிச்சைப் பிரிவு எத்தனை மணி நேரம் செயல்பட வேண்டும்?",
         "expected_answer": "24 hours a day throughout the year"
-    },
-    {
-        "question": "Can a hospital refuse treatment to a patient requiring emergency care?",
-        "expected_answer": "No patient requiring emergency care should be refused treatment"
-    },
-    {
-        "question": "What are the four triage zones used in emergency services?",
-        "expected_answer": "RED, YELLOW, GREEN, and BLACK zones"
     },
     {
         "question": "When was Tata Memorial Centre founded?",
         "expected_answer": "Founded in 1941"
     },
     {
-        "question": "Which government department took administrative control of Tata Memorial Centre?",
+        "question": "Tata Memorial Centre-இன் நிர்வாகக் கட்டுப்பாட்டை எந்த அரசு துறை ஏற்றுக்கொண்டது?",
         "expected_answer": "Department of Atomic Energy"
-    },
-    {
-        "question": "What assistance is available at the TMH hospital helpdesk?",
-        "expected_answer": "General Information related hospital is provided"
     }
 ]

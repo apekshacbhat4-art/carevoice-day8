@@ -1,0 +1,82 @@
+[
+    {
+        "question": "What is the emergency contact number at Apollo Hospitals?",
+        "english_translation": "What is the emergency contact number at Apollo Hospitals?",
+        "expected_answer": "In case of an emergency, dial 1066",
+        "dense_hit": false,
+        "hybrid_hit": true,
+        "rerank_hit": true
+    },
+    {
+        "question": "அப்பல்லோ மருத்துவமனையில் அவசரநிலைக்கான தொடர்பு எண் என்ன?",
+        "english_translation": "What is the emergency contact number at Apollo Hospitals?",
+        "expected_answer": "In case of an emergency, dial 1066",
+        "dense_hit": false,
+        "hybrid_hit": true,
+        "rerank_hit": true
+    },
+    {
+        "question": "What should patients bring when coming to Apollo Hospital?",
+        "english_translation": "What should patients bring when coming to Apollo Hospital?",
+        "expected_answer": "previous medical records and investigation reports",
+        "dense_hit": false,
+        "hybrid_hit": true,
+        "rerank_hit": true
+    },
+    {
+        "question": "அப்பல்லோ மருத்துவமனைக்கு வரும்போது நோயாளிகள் எவற்றைக் கொண்டு வர வேண்டும்?",
+        "english_translation": "What should patients bring when coming to Apollo Hospital?",
+        "expected_answer": "previous medical records and investigation reports",
+        "dense_hit": false,
+        "hybrid_hit": false,
+        "rerank_hit": true
+    },
+    {
+        "question": "How does Apollo provide transport for patients?",
+        "english_translation": "How does Apollo provide transport for patients?",
+        "expected_answer": "24x7 ambulance service",
+        "dense_hit": true,
+        "hybrid_hit": true,
+        "rerank_hit": true
+    },
+    {
+        "question": "அப்பல்லோ நோயாளிகளுக்கான போக்குவரத்து வசதியை எவ்வாறு வழங்குகிறது?",
+        "english_translation": "How does Apollo provide transport for patients?",
+        "expected_answer": "24x7 ambulance service",
+        "dense_hit": false,
+        "hybrid_hit": false,
+        "rerank_hit": true
+    },
+    {
+        "question": "What services and facilities are available on different floors at Apollo?",
+        "english_translation": "What services and facilities are available on different floors at Apollo?",
+        "expected_answer": "Intensive care units",
+        "dense_hit": false,
+        "hybrid_hit": false,
+        "rerank_hit": true
+    },
+    {
+        "question": "மருத்துவமனையின் அவசர சிகிச்சைப் பிரிவு எத்தனை மணி நேரம் செயல்பட வேண்டும்?",
+        "english_translation": "How many hours should a hospital emergency department function?",
+        "expected_answer": "24 hours a day throughout the year",
+        "dense_hit": false,
+        "hybrid_hit": true,
+        "rerank_hit": true
+    },
+    {
+        "question": "When was Tata Memorial Centre founded?",
+        "english_translation": "When was Tata Memorial Centre founded?",
+        "expected_answer": "Founded in 1941",
+        "dense_hit": false,
+        "hybrid_hit": true,
+        "rerank_hit": true
+    },
+    {
+        "question": "Tata Memorial Centre-இன் நிர்வாகக் கட்டுப்பாட்டை எந்த அரசு துறை ஏற்றுக்கொண்டது?",
+        "english_translation": "Which government department took administrative control of Tata Memorial Centre?",
+        "expected_answer": "Department of Atomic Energy",
+        "dense_hit": false,
+        "hybrid_hit": true,
+        "rerank_hit": true
+    }
+]

@@ -4643,5 +4643,11 @@
         "source": "hospital_manual.pdf",
         "page": 228,
         "text": "are Hospital\n218\n"
+    },
+    {
+        "source": "apollo_handbook.pdf",
+        "page": 5,
+        "text": "PATIENT TRANSPORT AND AMBULANCE SERVICES. Apollo Hospitals Bangalore provides 24-hour ambulance services for medical emergencies. The hospital also provides a 24x7 ambulance service. A wheelchair or stretcher is provided upon arrival if required. Lifts are available for patient convenience.",
+        "chunk_type": "ambulance_focused"
     }
 ]

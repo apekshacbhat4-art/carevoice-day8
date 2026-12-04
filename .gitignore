@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 *:SandBoxSafeFile
 *:Zone.Identifier
+data/embeddings_*.json
